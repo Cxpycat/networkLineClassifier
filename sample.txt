@@ -1,0 +1,26 @@
+192.168.1.1
+192.168.1.1
+8.8.8.8
+1.1.1.1
+2001:db8::1
+2001:db8::1
+10.0.0.0/8
+10.0.0.0/8
+192.168.0.0/16
+2001:db8::/32
+1.2.3.4/33
+1.2.3.4/8a
+8.8.8.8/
+http://example.com/path?x=1
+https://example.com/other
+http://example.com
+example.org/foo
+sub.example.com:8080/page
+example.com
+www.example.com
+HTTP://Example.COM/UPPER
+ftp://files.example.net/a
+просто случайный текст
+12345
+not a url at all
+/just/a/path
